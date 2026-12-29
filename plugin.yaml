@@ -1,0 +1,7 @@
+name: hermes-tinyasr
+version: 0.1.1
+description: Speech-to-text bridge between Hermes Agent and a self-hosted TinyASR server
+config_schema:
+  host:
+    type: str
+    description: TinyASR private IPv4 address or 127.0.0.1, without a port
